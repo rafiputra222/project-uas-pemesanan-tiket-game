@@ -1,0 +1,43 @@
+Folder PATH listing for volume Windows
+Volume serial number is 2EEC-4C0C
+C:.
+¦   dashboard.blade.php
+¦   structure.txt
+¦   welcome.blade.php
+¦   
++---auth
+¦       confirm-password.blade.php
+¦       forgot-password.blade.php
+¦       login.blade.php
+¦       register.blade.php
+¦       reset-password.blade.php
+¦       verify-email.blade.php
+¦       
++---components
+¦       application-logo.blade.php
+¦       auth-session-status.blade.php
+¦       danger-button.blade.php
+¦       dropdown-link.blade.php
+¦       dropdown.blade.php
+¦       input-error.blade.php
+¦       input-label.blade.php
+¦       modal.blade.php
+¦       nav-link.blade.php
+¦       primary-button.blade.php
+¦       responsive-nav-link.blade.php
+¦       secondary-button.blade.php
+¦       text-input.blade.php
+¦       
++---layouts
+¦       app.blade.php
+¦       guest.blade.php
+¦       navigation.blade.php
+¦       
++---profile
+    ¦   edit.blade.php
+    ¦   
+    +---partials
+            delete-user-form.blade.php
+            update-password-form.blade.php
+            update-profile-information-form.blade.php
+            
